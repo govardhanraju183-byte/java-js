@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>js basics</title>
+    </head>
+    <body>
+        <script>
+            document.write("welcome to js","<br>");
+            console.log("debugging soon");
+            console.table([10,20,30,40,50]);
+
+            document.write(10+10, "<br>");
+            document.write(10+ +"10","<br>");
+            document.write(10- "10","<br>");
+            document.write(10* "10","<br>");
+            document.write(10 / "10","<br>");
+
+            //true-1
+            //false-0
+            document.write(1+true, "<br>");
+            document.write(1+true+true+false, "<br>");
+            document.write(1+"true","<br>");
+            document.write(1/false, "<br>");
+            document.write(true/true, "<br>");
+            document.write(false/true, "<br>");
+
+
+            //= (assignment)
+            //== (comparasion)
+            //=== (strict comparasion)
+            document.write(10 == "10", "<br>");
+            document.write(10 ==="10", "<br>");
+            document.write(1 == "one", "<br>");
+            document.write(1 === "one", "<br>");
+
+            document.write(10>9>8, "<br>");
+            document.write(1<2<3, "<br>");
+
+            document.write(10+5/10-5, "<br>");
+            //BODMAS
+            //B - bracket
+            //O - OF
+            //D - DIVISION
+            //M - MULTIPLICATION
+            //A - ADDITION
+            //S - SUBTRACTION
+            document.write((10+5)/(10-5), "<br>");
+
+
+            //ternary operator
+            //condition ? block1 : block2
+            true ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            !true ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            false ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            !false ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            10>9>8 ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            !(10>9>8) ? document.write("frontend", "<br>"):document.write("backend", "<br>");
+            
+        </script>
+    </body>
+</html>
